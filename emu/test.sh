@@ -1,4 +1,4 @@
-android_version=$(adb shell getprop ro.build.version.release); echo version=$android_version
+adb shell getprop ro.build.version.release
 adb shell pm list packages | grep -i witcher || echo not-installed
 adb logcat -c
 adb shell monkey -p com.anime.witcher -c android.intent.category.LAUNCHER 1
